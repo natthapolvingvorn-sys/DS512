@@ -56,19 +56,22 @@ Student Performance Dataset
 •	Kaggle Student Performance Dataset
 Link : https://www.kaggle.com/datasets/spscientist/students-performance-in-exams?fbclid=IwY2xjawV0hxhleHRuA2FlbQIxMABwZG9mBWJyaWQRMW8ybm5ycEk0OUR2TDMzSzlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfM-hTVzYmhYGygorsBj4R6cPtwLA8bP0f37ZGwsVLoMlsz11nZR0avv2TlsY_aem_cmGhA2ZAR4RZ1ZPQrFwJCA
 
-# 5. Data Dictionary
-ชื่อตัวแปร	ประเภทข้อมูล	รายละเอียด
-gender	Categorical	เพศของนักเรียน
-race_ethnicity	Categorical	กลุ่มชาติพันธุ์
-parental_level_of_education	Categorical	ระดับการศึกษาของผู้ปกครอง
-lunch	Categorical	ประเภทอาหารกลางวัน
-test_preparation_course	Categorical	การเข้าร่วมคอร์สเตรียมสอบ
-math_score	Numeric	คะแนนคณิตศาสตร์
-reading_score	Numeric	คะแนนการอ่าน
-writing_score	Numeric	คะแนนการเขียน
-average_score	Numeric	คะแนนเฉลี่ยรวม
-pass_fail	Target Variable	ผ่าน/ไม่ผ่าน
+# 5. Students Performance Dataset Data Dictionary
 
+| Column Name | Data Type | Description | Values / Range |
+|------------|-----------|-------------|----------------|
+| gender | Categorical | เพศของนักเรียน | female, male |
+| race/ethnicity | Categorical | กลุ่มเชื้อชาติ/ชาติพันธุ์ | group A, group B, group C, group D, group E |
+| parental level of education | Categorical | ระดับการศึกษาสูงสุดของผู้ปกครอง | bachelor's degree, master's degree, associate's degree, some college, high school, some high school |
+| lunch | Categorical | ประเภทอาหารกลางวัน | standard, free/reduced |
+| test preparation course | Categorical | การเข้าร่วมหลักสูตรเตรียมสอบ | completed, none |
+| math score | Integer | คะแนนสอบวิชาคณิตศาสตร์ | 0 - 100 |
+| reading score | Integer | คะแนนสอบวิชาการอ่าน | 0 - 100 |
+| writing score | Integer | คะแนนสอบวิชาการเขียน | 0 - 100 |
+| Average_Score | Float | ค่าเฉลี่ยของ Math, Reading และ Writing | 0.00 - 100.00 |
+| Pass_Status | Binary | สถานะการผ่านเกณฑ์ | 0 = Fail, 1 = Pass |
+| Performance_Tier | Categorical | ระดับผลการเรียน | At-Risk, Medium, High |
+| Round | Float | Average Score ที่ปัดเศษ 2 ตำแหน่ง | 0.00 - 100.00 |
 # 6. Key Findings
 จากการวิเคราะห์ข้อมูลพบว่า
 1. ประเภทอาหารกลางวันส่งผลต่อผลการเรียน
