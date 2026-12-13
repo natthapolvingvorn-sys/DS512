@@ -73,7 +73,7 @@
 * กลุ่มที่สอบผ่าน (`Pass_Status = 1`) มีคะแนนเฉลี่ยและระดับคะแนนสูงกว่ากลุ่มที่สอบไม่ผ่าน (`Pass_Status = 0`) ในทุกวิชา โดยเฉพาะด้านการเขียน (`writing score` เฉลี่ย 77.07 เทียบกับ 54.36) และการอ่าน (`reading score` เฉลี่ย 77.90 เทียบกับ 55.91)
 
 ### 6.2 ความสัมพันธ์ระหว่างคะแนนรายวิชา (Correlation Matrix)
-<img width="623" height="413" alt="image" src="https://github.com/user-attachments/assets/c2b135f9-5593-4413-a9fd-0ed811fa3ba7" />
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/5ee26537-6143-42e6-80f7-2c57b0edb2cd" />
 
 * คะแนน `reading score` และ `writing score` มีความสัมพันธ์เชิงบวกสูงมาก (`0.95`) แสดงว่าทักษะการอ่านและการเขียนพัฒนาไปในทิศทางเดียวกันอย่างชัดเจน
 * คะแนน `math score` มีความสัมพันธ์เชิงบวกในระดับสูงกับ `reading score` (`0.82`) และ `writing score` (`0.80`) สะท้อนว่าผู้เรียนที่มีพื้นฐานด้านภาษาและคณิตศาสตร์แข็งแรงมักทำคะแนนโดยรวมได้ดี
