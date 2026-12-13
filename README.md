@@ -51,7 +51,7 @@
 | Column Name | Data Type | คำอธิบาย | ค่าที่เป็นไปได้ / ช่วงข้อมูล |
 | :--- | :--- | :--- | :--- |
 | `gender` | Categorical | เพศของนักเรียน | `female`, `male` |
-| `race/ethnicity` | Categorical | กลุ่มประชากร/ชาติพันธุ์ในชุดข้อมูล | `group A`, `group B`, `group C`, `group D`, `group E` |
+| `race/ethnicity` | Categorical | กลุ่มประชากร/เชื้อชาติ | `group A`, `group B`, `group C`, `group D`, `group E` |
 | `parental level of education` | Categorical | ระดับการศึกษาสูงสุดของผู้ปกครอง | `some high school`, `high school`, `some college`, `associate's degree`, `bachelor's degree`, `master's degree` |
 | `lunch` | Categorical | ประเภทสวัสดิการอาหารกลางวัน | `standard`, `free/reduced` |
 | `test preparation course` | Categorical | สถานะการเข้าคอร์สเตรียมสอบ | `none`, `completed` |
