@@ -1,5 +1,5 @@
-# ระบบวิเคราะห์ปัจจัยและคัดกรองกลุ่มเสี่ยงทางการเรียนเพื่อลดอัตราการสอบตกของนักเรียน
-**Student Performance Analytics & Early Risk Profiling System — รายวิชา DS512 / DS513**
+# EduRisk Early-Warning System (EWS)
+ระบบสัญญาณเตือนภัยความเสี่ยงทางการเรียนของนักศึกษา
 
 ---
 
